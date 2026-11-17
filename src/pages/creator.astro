@@ -1,18 +1,19 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import LinkTree from '../components/LinkTree.astro';
-import SpotifyPlaylist from '../components/SpotifyPlaylist.astro';
 ---
 
 <BaseLayout
 	title="Creator | Diana Pinto"
-	description="Contenido tech, redes sociales, colaboraciones y mentorías de Diana Pinto."
+	description="Podcast episodes and brand collaborations by Diana Pinto."
 	bodyClass="creator-page"
 >
-	<nav class="engineering-nav creator-nav" aria-label="Site navigation">
-		<a href="/" class="font-mono text-sm text-subtle hover:text-ink">Diana Pinto</a>
-		<a href="/engineering" class="font-mono text-sm text-subtle hover:text-ink">Engineering &rarr;</a>
-	</nav>
-	<LinkTree />
-	<SpotifyPlaylist />
+	<main class="engineering-shell">
+		<nav class="engineering-nav" aria-label="Creator navigation">
+			<a href="/">Diana Pinto</a>
+			<a href="/engineering">Engineering &rarr;</a>
+		</nav>
+		<section class="creator-index" aria-label="Creator links">
+			<a class="creator-bio-link" href="/bio">View my bio &rarr;</a>
+		</section>
+	</main>
 </BaseLayout>
