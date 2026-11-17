@@ -1,15 +1,17 @@
 # soydianapinto.github.io
 
 Personal website for Diana Pinto, built with Astro and Tailwind CSS.
-The interface uses a minimal dark theme inspired by terminal interfaces and
-developer-focused websites.
+The site has a personal entry point for Diana's engineering portfolio and
+creator content, with a minimal visual system inspired by technical notebooks.
 
 [![Site status](https://img.shields.io/badge/site-running-2ea44f?style=flat-square)](https://soydianapinto.github.io/)
 
 ## Features
 
 - Mobile-first and responsive design.
-- Static [LinkTree](./src/components/LinkTree.astro) component.
+- A focused home gateway linking to the engineering portfolio and creator content.
+- Engineering portfolio at `/engineering`.
+- Full creator and profile links at `/creator`.
 - Terminal-style [About Me](./src/components/AboutMe.astro) section.
 - Responsive [Projects](./src/components/Projects.astro) grid.
 - Links to LinkedIn, AWS Community Builder, Women Who Code, Next Review, and
@@ -59,11 +61,14 @@ The site will be available at `http://localhost:4321`.
 ├── public/                  # Static assets
 ├── src/
 │   ├── components/
+│   │   ├── HomeGateway.astro # Main entry point
 │   │   ├── AboutMe.astro    # Terminal-style profile overview
 │   │   ├── LinkTree.astro   # Profile and links list
 │   │   └── Projects.astro   # Project cards
 │   ├── pages/
-│   │   └── index.astro      # Main page
+│   │   ├── engineering/     # Engineering portfolio
+│   │   ├── creator.astro    # Full creator LinkTree
+│   │   └── index.astro      # Main gateway
 │   └── styles/
 │       └── global.css       # Tailwind and base styles
 ├── astro.config.mjs

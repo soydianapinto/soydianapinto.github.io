@@ -6,6 +6,8 @@ export const profile = {
 	handle: '@soydianapinto',
 	headline: 'Ingeniera Full-Stack & Creadora de Contenido Tech',
 	jobTitle: 'Ingeniera Full-Stack y Creadora de Contenido Tech',
+	/** Program name, in progress. Keep this string identical on LinkedIn and the CV. */
+	doctorate: 'Doctorado en Ciencias Aplicadas y Tecnologías',
 	description:
 		'Conoce a Diana Pinto, ingeniera Full-Stack y creadora de contenido tech. Encuentra sus redes sociales, proyectos y formas de contacto.',
 	title: 'Diana Pinto | Full-Stack Engineer & Tech Creator',
@@ -55,7 +57,17 @@ export const outbound = {
 	support: 'https://www.paypal.com/paypalme/soydianapinto',
 	facebookSubscribe: 'https://www.facebook.com/soydianapinto/subscribe',
 	collaboration: 'mailto:depa.apolinar@gmail.com?subject=Colaboraci%C3%B3n%20con%20Diana%20Pinto',
+	engineering: 'mailto:depa.apolinar@gmail.com?subject=Engineering',
 } as const;
+
+export const engineering = {
+	path: '/engineering',
+	thesis:
+		'I build software where trust is the requirement: encrypted, verifiable systems and, now, systems assisted by AI. I show the work: decisions, trade-offs, failures, and evidence.',
+} as const;
+
+/** Stack already stated on the public profile. */
+export const stack = ['Java', 'Spring Boot', 'React', 'AWS', 'Azure'] as const;
 
 const spotifyPlaylistId = '3KaA1cmL17vYQbxIBZ31Se';
 
@@ -78,14 +90,14 @@ type ProfileLink = {
 
 export const profileLinks: ProfileLink[] = [
 	{
+		label: 'Ingeniería',
+		description: 'Sistemas, decisiones y evidencia',
+		href: engineering.path,
+	},
+	{
 		label: 'Colaboraciones y campañas',
 		description: 'Contacto para marcas',
 		href: outbound.collaboration,
-	},
-	{
-		label: 'AWS Community Builder',
-		description: 'Perfil de la comunidad AWS',
-		href: outbound.aws,
 	},
 	{
 		label: 'Mentorías / Tutorías',
@@ -102,7 +114,6 @@ export const profileLinks: ProfileLink[] = [
 		description: 'Si te gusta mi contenido, puedes invitarme un cafesito',
 		href: outbound.support,
 	},
-	// TODO: Restore the Cold Brew link.
 ];
 
 export const projects = [

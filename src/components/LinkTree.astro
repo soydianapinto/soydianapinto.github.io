@@ -34,7 +34,11 @@ import { externalLinkAttrs, profile, profileLinks } from '../data/site';
 					{profileLinks.map((link) => (
 						<li>
 							{link.sectionLabel && <p class="section-label">{link.sectionLabel}</p>}
-							<a class="group link-button" href={link.href} {...externalLinkAttrs}>
+							<a
+								class="group link-button"
+								href={link.href}
+								{...(link.href.startsWith('/') ? {} : externalLinkAttrs)}
+							>
 								<span class="min-w-0">
 									<span class="block font-medium text-ink transition-colors group-hover:text-black">
 										{link.label}
