@@ -114,7 +114,7 @@
 	}
 
 	.creator-index {
-		@apply pt-12 text-center sm:pt-16;
+		@apply border-t border-black/15 py-8 text-center;
 	}
 
 	.creator-bio-link {
@@ -127,6 +127,124 @@
 
 	.creator-bio-link:hover {
 		text-decoration-color: var(--color-ink);
+	}
+
+	.creator-footer {
+		@apply flex items-center justify-between gap-6 border-t border-black/15 py-8;
+	}
+
+	.creator-hub-footer {
+		@apply justify-center;
+	}
+
+	.creator-footer-action {
+		@apply inline-block text-sm font-bold text-ink;
+		text-decoration: underline;
+		text-decoration-color: rgb(0 35 73 / 35%);
+		text-underline-offset: 5px;
+	}
+
+	.creator-footer-action:hover {
+		text-decoration-color: var(--color-ink);
+	}
+
+	.creator-hero {
+		@apply max-w-2xl pb-12 pt-12 sm:pb-16 sm:pt-16;
+	}
+
+	.creator-hero h1 {
+		@apply mt-3 max-w-xl text-3xl leading-tight tracking-tight sm:text-4xl;
+		font-family: var(--font-serif);
+	}
+
+	.creator-hero > p:last-child {
+		@apply mt-5 text-sm text-subtle;
+	}
+
+	.creator-sections {
+		@apply border-t border-black/15;
+	}
+
+	.creator-sections > a,
+	.creator-sections > div {
+		@apply flex items-center justify-between gap-6 border-b border-black/15 py-5;
+	}
+
+	.creator-sections > a {
+		@apply text-ink transition-colors hover:bg-black/[0.03];
+	}
+
+	.creator-sections > a > span:first-child,
+	.creator-sections > div > span:first-child {
+		@apply flex min-w-0 flex-col gap-1;
+	}
+
+	.creator-sections strong {
+		@apply text-base font-bold;
+	}
+
+	.creator-sections small {
+		@apply text-sm leading-6 text-subtle;
+	}
+
+	.creator-sections > a > span:last-child {
+		@apply shrink-0 font-mono text-lg text-subtle;
+	}
+
+	.creator-sections > div > span:last-child {
+		@apply shrink-0 text-xs uppercase tracking-[0.12em] text-subtle;
+	}
+
+	.creator-metrics,
+	.creator-partners,
+	.creator-audience {
+		@apply border-t border-black/15 py-8;
+	}
+
+	.creator-metrics h2,
+	.creator-partners h2,
+	.creator-audience h2 {
+		@apply text-lg font-bold;
+	}
+
+	.creator-partners p {
+		@apply mt-3 text-base leading-7 text-subtle;
+	}
+
+	.creator-partners strong {
+		@apply font-bold text-ink;
+	}
+
+	.creator-metric-grid {
+		@apply mt-5 grid gap-px border border-black/15 bg-black/15 sm:grid-cols-2;
+	}
+
+	.creator-metric-grid article {
+		@apply bg-white p-5;
+	}
+
+	.creator-metric-grid strong {
+		@apply block font-serif text-3xl font-normal text-accent sm:text-4xl;
+	}
+
+	.creator-metric-grid p {
+		@apply mt-2 max-w-xs text-sm leading-6 text-subtle;
+	}
+
+	.creator-audience {
+		@apply grid gap-6 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)];
+	}
+
+	.creator-audience p {
+		@apply mt-3 max-w-md text-sm leading-6 text-subtle;
+	}
+
+	.creator-audience ul {
+		@apply space-y-2 text-sm;
+	}
+
+	.creator-audience li {
+		@apply border-b border-black/10 pb-2;
 	}
 
 	.profile-overlay {
@@ -197,8 +315,12 @@
 	}
 
 	.playlist-section #spotify-playlist {
-		@apply overflow-hidden rounded-3xl p-2;
+		@apply relative flex min-h-[368px] items-center justify-center overflow-hidden rounded-3xl p-2;
 		background: var(--color-accent);
+	}
+
+	.spotify-loading {
+		@apply font-mono text-xs text-white/70;
 	}
 
 	.project-card {

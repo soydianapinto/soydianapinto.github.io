@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
 	title="Creator | Diana Pinto"
-	description="Podcast episodes and brand collaborations by Diana Pinto."
+	description="Tech content, videos, podcast episodes, and brand collaborations by Diana Pinto."
 	bodyClass="creator-page"
 >
 	<main class="engineering-shell">
@@ -12,8 +12,45 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 			<a href="/">Diana Pinto</a>
 			<a href="/engineering">Engineering &rarr;</a>
 		</nav>
-		<section class="creator-index" aria-label="Creator links">
-			<a class="creator-bio-link" href="/bio">View my bio &rarr;</a>
+
+		<header class="creator-hero">
+			<p class="engineering-kicker">Creator</p>
+			<h1>Tech explained clearly, for people building what's next.</h1>
+		</header>
+
+		<section class="creator-sections" aria-label="Creator sections">
+			<a href="/collabs">
+				<span>
+					<strong>Collaborations</strong>
+					<small>Brand partnerships and audience insights.</small>
+				</span>
+				<span aria-hidden="true">&rarr;</span>
+			</a>
+			<div>
+				<span>
+					<strong>Content</strong>
+					<small>Featured posts and educational resources.</small>
+				</span>
+				<span>Coming soon</span>
+			</div>
+			<div>
+				<span>
+					<strong>Videos</strong>
+					<small>Short-form and long-form videos about software engineering.</small>
+				</span>
+				<span>Coming soon</span>
+			</div>
+			<div>
+				<span>
+					<strong>Podcast</strong>
+					<small>Conversations about technology, careers, and building in public.</small>
+				</span>
+				<span>Coming soon</span>
+			</div>
 		</section>
+
+		<footer class="creator-footer creator-hub-footer">
+			<a class="creator-footer-action" href="/bio">View my social links &rarr;</a>
+		</footer>
 	</main>
 </BaseLayout>
