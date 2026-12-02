@@ -97,7 +97,7 @@ export const profileLinks: ProfileLink[] = [
 	{
 		label: 'Colaboraciones y campañas',
 		description: 'Contacto para marcas',
-		href: outbound.collaboration,
+		href: '/collabs',
 	},
 	{
 		label: 'Mentorías / Tutorías',
