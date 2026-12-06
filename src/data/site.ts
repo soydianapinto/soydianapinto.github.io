@@ -11,8 +11,8 @@ export const profile = {
 	description:
 		'Conoce a Diana Pinto, ingeniera Full-Stack y creadora de contenido tech. Encuentra sus redes sociales, proyectos y formas de contacto.',
 	title: 'Diana Pinto | Full-Stack Engineer & Tech Creator',
-	/** Combined follower count across the social profiles. Last updated October 12, 2026. */
-	followers: 60174,
+	/** Combined follower count across the social profiles. Last updated December 5, 2026. */
+	followers: 63600,
 };
 
 export const socialLinks = [
