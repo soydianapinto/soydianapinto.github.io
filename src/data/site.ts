@@ -15,6 +15,8 @@ export const profile = {
 	followers: 63600,
 };
 
+const youtubeChannelUrl = 'https://www.youtube.com/channel/UCcCb2sTaPgF4Cq7K17p4N3A';
+
 export const socialLinks = [
 	{
 		label: 'Instagram',
@@ -32,11 +34,6 @@ export const socialLinks = [
 		href: 'https://www.linkedin.com/in/soydianapinto/',
 	},
 	{
-		label: 'YouTube',
-		src: '/icons/youtube.svg',
-		href: 'https://www.youtube.com/channel/UCcCb2sTaPgF4Cq7K17p4N3A',
-	},
-	{
 		label: 'TikTok',
 		src: '/icons/tiktok.svg',
 		href: 'https://www.tiktok.com/@soydianapinto',
@@ -45,6 +42,16 @@ export const socialLinks = [
 		label: 'GitHub',
 		src: '/icons/github.svg',
 		href: 'https://github.com/soydianapinto',
+	},
+	{
+		label: 'X',
+		src: '/icons/x.svg',
+		href: 'https://x.com/soydianapinto',
+	},
+	{
+		label: 'Threads',
+		src: '/icons/threads.svg',
+		href: 'https://www.threads.net/@soydianapinto',
 	},
 ] as const;
 
@@ -58,6 +65,7 @@ export const outbound = {
 	facebookSubscribe: 'https://www.facebook.com/soydianapinto/subscribe',
 	collaboration: 'mailto:depa.apolinar@gmail.com?subject=Colaboraci%C3%B3n%20con%20Diana%20Pinto',
 	engineering: 'mailto:depa.apolinar@gmail.com?subject=Engineering',
+	podcast: 'https://open.spotify.com/show/2QXHPKIP7NFGW6uR6rHVX1?si=1b0656af4c674c99',
 } as const;
 
 export const engineering = {
@@ -89,6 +97,16 @@ type ProfileLink = {
 };
 
 export const profileLinks: ProfileLink[] = [
+	{
+		label: 'Podcast en Spotify',
+		description: 'Escucha mi podcast',
+		href: outbound.podcast,
+	},
+	{
+		label: 'Canal de YouTube',
+		description: 'Videos y contenido tech',
+		href: youtubeChannelUrl,
+	},
 	{
 		label: 'Ingeniería',
 		description: 'Sistemas, decisiones y evidencia',
