@@ -1,0 +1,26 @@
+---
+import ContentSection from './ContentSection.astro';
+import { externalLinkAttrs, spotifyPodcast } from '../data/site';
+---
+
+<ContentSection labelledBy="podcast-title" class="podcast-section">
+	<h2 id="podcast-title" class="section-title mb-2">Podcast</h2>
+	<p class="mb-4 text-center text-sm leading-6">
+		<a
+			class="text-subtle underline decoration-current/40 underline-offset-4 transition-colors hover:text-ink"
+			href={spotifyPodcast.url}
+			{...externalLinkAttrs}
+		>
+			Escucha el podcast en Spotify
+		</a>
+	</p>
+	<iframe
+		title="Podcast de Diana Pinto en Spotify"
+		src={spotifyPodcast.embedUrl}
+		width="100%"
+		height="352"
+		loading="lazy"
+		allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+		referrerpolicy="strict-origin-when-cross-origin"
+	></iframe>
+</ContentSection>

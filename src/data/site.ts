@@ -78,6 +78,12 @@ export const engineering = {
 export const stack = ['Java', 'Spring Boot', 'React', 'AWS', 'Azure'] as const;
 
 const spotifyPlaylistId = '3KaA1cmL17vYQbxIBZ31Se';
+const spotifyPodcastId = '2QXHPKIP7NFGW6uR6rHVX1';
+
+export const spotifyPodcast = {
+	url: outbound.podcast,
+	embedUrl: `https://open.spotify.com/embed/show/${spotifyPodcastId}`,
+};
 
 export const spotifyPlaylist = {
 	uri: `spotify:playlist:${spotifyPlaylistId}`,
@@ -98,14 +104,14 @@ type ProfileLink = {
 
 export const profileLinks: ProfileLink[] = [
 	{
-		label: 'Podcast en Spotify',
-		description: 'Escucha mi podcast',
-		href: outbound.podcast,
-	},
-	{
 		label: 'Canal de YouTube',
 		description: 'Videos y contenido tech',
 		href: youtubeChannelUrl,
+	},
+	{
+		label: 'Podcast en Spotify',
+		description: 'Escucha mi podcast',
+		href: outbound.podcast,
 	},
 	{
 		label: 'Ingeniería',

@@ -307,6 +307,7 @@
 		@apply overflow-x-auto p-5 sm:p-6;
 	}
 
+	.podcast-section iframe,
 	.playlist-section iframe {
 		display: block;
 		width: 100%;
